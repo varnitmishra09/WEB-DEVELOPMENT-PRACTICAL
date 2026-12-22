@@ -1,1 +1,25 @@
-# WEB-DEVELOPMENT-PRACTICAL
+# 🌐 Web Technologies Lab — Practicals (1–5)
+
+A clean collection of foundational web development practicals covering semantic HTML, CSS styling, layouts, forms, and interactive JavaScript.
+
+## 📁 Project Structure
+
+```text
+web-practicals/
+├── README.md
+├── practical-01-html-basics/
+│   └── index.html
+├── practical-02-css-box-model-card/
+│   ├── index.html
+│   └── style.css
+├── practical-03-responsive-layout/
+│   ├── index.html
+│   └── style.css
+├── practical-04-form-validation/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+└── practical-05-dom-todo-app/
+    ├── index.html
+    ├── style.css
+    └── script.js
