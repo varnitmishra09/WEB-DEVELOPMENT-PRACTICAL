@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varnit Kumar Mishra | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Varnit kumar mishra<span>.dev</span></a>
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks" class="nav-links">
+        <a href="#about">About</a><br>
+        <a href="#skills">Skills</a><br>
+        <a href="#projects">Projects</a><br>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="tag">B.Tech CSE • Rungta International Skills University</p>
+          <h1>Hi, I'm <span>Varnit Kumar Mishra</span></h1>
+          <p class="subtitle">
+            Building web interfaces, practicing Python data analysis, and exploring
+            Cybersecurity &amp; AI/ML.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">View Projects</a><br>
+            <a href="https://github.com/varnitmishra09" target="_blank" rel="noopener" class="btn ghost">GitHub</a><br>
+            <a href="https://www.linkedin.com/in/varnit-mishra-a87128423?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="btn ghost">LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-img-wrap">
+          <img src="images/varnit-photo1.jpeg" alt="Varnit Kumar Mishra portrait" class="profile-img" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="section-lead">
+          First-year Computer Science &amp; Engineering student focused on hands-on coding,
+          clean front-end structure, and data-driven problem solving. Active in club coding
+          and online technical programs.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt-bg">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML5 semantic markup, responsive CSS3 (Flexbox/Grid), JavaScript DOM.</p>
+          </div>
+          <div class="card">
+            <h3>Programming &amp; Data</h3>
+            <p>Python, C, NumPy, Pandas, Matplotlib, CSV cleaning &amp; visualization.</p>
+          </div>
+          <div class="card">
+            <h3>Security &amp; AI/ML</h3>
+            <p>Networking &amp; cybersecurity fundamentals, geodata ML exploration.</p>
+          </div>
+          <div class="card">
+            <h3>Tools &amp; Workflow</h3>
+            <p>Git &amp; GitHub, VS Code, google clobe , letcode, Netlify/Vercel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <h3>Student Marks Calculator</h3>
+            <p>Interactive JS app with input range validation, percentage/grade logic, and dynamic DOM updates.</p>
+            <span class="tech">HTML • CSS • JavaScript</span>
+          </article>
+          <article class="card project-card">
+            <h3>Placement Data Analyzer</h3>
+            <p>Python script using Pandas and Matplotlib to clean placement data and generate summary charts.</p>
+            <span class="tech">Python • Pandas • Matplotlib</span>
+          </article>
+          <article class="card project-card">
+            <h3>Product Showcase &amp; Fest Pages</h3>
+            <p>Responsive layouts featuring cards, badges, media queries, and semantic HTML5 structure.</p>
+            <span class="tech">HTML5 • CSS3</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt-bg">
+      <div class="container contact-box">
+        <h2>Contact</h2>
+        <p>Connect with me for lab work, collaborations, or tech discussions.</p>
+        <div class="contact-links">
+          <a href="https://github.com/varnitmishra09" target="_blank" rel="noopener">github.com/varnitmishra09</a><br><br>
+          <a href="https://www.linkedin.com/in/varnit-mishra-a87128423?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn Profile</a><br>
+          <a href="mailto:varnitm270@gmail.com">your-email</a>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="senderName" placeholder="Your Name" required />
+          <input type="email" id="senderEmail" placeholder="Your Email" required /><br>
+          <textarea id="senderMsg" rows="4" placeholder="Your Message" required></textarea><br>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Varnit Kumar Mishra •sonebhadra, utterpradesh</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

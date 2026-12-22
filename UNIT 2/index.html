@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="College fest information page created for the Web Development Laboratory, Unit 2.">
+  <title>RU Fest 2026 | Rungta International Skills University</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #172033;
+      background: #f5f7fb;
+    }
+    header {
+      color: white;
+      text-align: center;
+      padding: 58px 20px;
+      background: linear-gradient(120deg, #101b46, #5633a5, #087e8b);
+    }
+    header .university { font-size: .95rem; letter-spacing: 1px; margin-bottom: 12px; }
+    header h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin-bottom: 10px; }
+    header p { max-width: 700px; margin: auto; }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #111b3d;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    nav a:hover, nav a:focus { background: #5a43b5; outline: none; }
+    main { width: min(1100px, 92%); margin: 34px auto; }
+    section {
+      background: white;
+      margin-bottom: 28px;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 5px 20px rgba(20, 35, 70, .07);
+      scroll-margin-top: 75px;
+    }
+    h2 { color: #263b80; margin-bottom: 14px; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .gallery figure { overflow: hidden; border-radius: 10px; background: #e8ecf7; }
+    .gallery img { display: block; width: 100%; height: 210px; object-fit: cover; }
+    figcaption { padding: 10px; font-size: .9rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; min-width: 520px; }
+    th, td { border: 1px solid #dce2ef; padding: 12px; text-align: left; }
+    th { background: #263b80; color: white; }
+    tbody tr:nth-child(even) { background: #f2f5fc; }
+    .media-box { margin-top: 16px; }
+    video { width: 100%; max-width: 680px; border-radius: 10px; background: #111; }
+    .note { color: #5b6475; font-size: .9rem; margin-top: 10px; }
+    footer { text-align: center; padding: 24px 16px; background: #111b3d; color: white; }
+    footer a { color: #b8dfff; }
+    @media (max-width: 700px) {
+      .gallery { grid-template-columns: 1fr; }
+      .gallery img { height: 230px; }
+      section { padding: 20px; }
+      nav { gap: 2px; }
+      nav a { padding: 7px 10px; font-size: .92rem; }
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <p class="university">RUNGTA INTERNATIONAL SKILLS UNIVERSITY, BHILAI</p>
+    <h1>RU FEST 2026</h1>
+    <p>A celebration of creativity, technology, music and student talent. Explore the event highlights and sample schedule below.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#media">Media</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About the Fest</h2>
+      <p>RU Fest is a sample college-fest information page made as a Unit 2 practical project for the Web Development Laboratory. It presents a place for students to discover activities, share ideas and enjoy campus life.</p>
+      <p class="note">Academic demo: the fest name, dates and timings on this page are sample content, not an official university announcement.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>Fest Gallery</h2>
+      <p>A few moments representing the energy of a college celebration.</p>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=80" alt="Crowd enjoying a live music concert">
+          <figcaption>Live Music</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Students working together with laptops">
+          <figcaption>Technology and Innovation</figcaption>
+        </figure>
+        <figure>
+          <img src="https://media.istockphoto.com/id/2229999162/photo/excited-fan-waving-t-shirt-at-concert-with-red-and-blue-lights.jpg?s=612x612&w=0&k=20&c=mDiQqTPy1OlyWJ8y13NH5iHmjnA3oUwdpoxP8Y2apiY=" alt="Colourful stage lights at an event">
+          <figcaption>Stage and Celebration</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Event Name</th><th scope="col">Date</th><th scope="col">Timing</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Opening Ceremony</td><td>Sample Day 1</td><td>10:00 AM - 11:00 AM</td></tr>
+            <tr><td>Code and Quiz Challenge</td><td>Sample Day 1</td><td>11:30 AM - 1:00 PM</td></tr>
+            <tr><td>Dance and Music</td><td>Sample Day 1</td><td>2:00 PM - 4:00 PM</td></tr>
+            <tr><td>Prize Distribution</td><td>Sample Day 1</td><td>4:30 PM - 5:30 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The schedule is illustrative and should not be treated as a real event timetable.</p>
+    </section>
+
+    <section id="media">
+      <h2>Fest Video</h2>
+      <p>HTML5 video element demonstration:</p>
+      <div class="media-box">
+        <video controls preload="metadata" poster="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=80">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the HTML5 video element.
+        </video>
+      </div>
+      <p class="note">The sample video is hosted externally, so an internet connection is required to play it.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>Institution:</strong> Rungta International Skills University, Bhilai</p>
+      <p><strong>Department:</strong> School of Computer Science and Engineering</p>
+      <p><strong>Practical:</strong> Web Development Laboratory - Unit 2</p>
+      <p><a href="https://www.rungta.ac.in/" target="_blank" rel="noopener noreferrer">Visit Rungta website</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Web Development Laboratory | RU-100-01-00002-V2</p>
+    <p>Rungta International Skills University, Bhilai</p>
+  </footer>
+</body>
+</html>
