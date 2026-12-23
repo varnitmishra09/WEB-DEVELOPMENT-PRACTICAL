@@ -1,4 +1,5 @@
 Web Development Laboratory Practicals
+
 University: Rungta International Skills University, Bhilai
 School: School of Computer Science and Engineering
 Course: Web Development: HTML, CSS, and JavaScript
