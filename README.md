@@ -1,40 +1,75 @@
 Web Development Laboratory Practicals
 
 University: Rungta International Skills University, Bhilai
+
 School: School of Computer Science and Engineering
+
 Course: Web Development: HTML, CSS, and JavaScript
+
 Course Code: RU-100-01-00002-V2
+
 Practical Set: Five Practicals (One from Each Unit)
+
 This repository contains the five unit-wise practicals for the Web Development Laboratory.
+
 Practicals
+
 Practical
+
 Unit
+
 Title
+
 Main Technologies
+
 1
+
 Unit 1
+
 Personal Profile Webpage
+
 HTML5
+
 2
+
 Unit 2
+
 College Fest Information Page
+
 HTML5
+
 3
+
 Unit 3
+
 Product Showcase Webpage Using CSS
+
 HTML5, CSS3
+
 4
+
 Unit 4
+
 Interactive Student Marks Calculator
+
 HTML5, CSS3, JavaScript
+
 5
+
 Unit 5
+
 Deploy a Personal Portfolio Website
+
 HTML5, CSS3, JavaScript, GitHub Pages
+
 Practical 1: Personal Profile Webpage
+
 Create a complete HTML5 profile page containing:
+
 Page title and main heading.
+
 Introduction, education, and interests sections.
+
 Profile image with suitable alternative text and dimensions.
 Links to at least two useful websites and one email link.
 Education table with appropriate headings.
