@@ -11,7 +11,9 @@ Course Code: RU-100-01-00002-V2
 # 🌐 Web Technologies Lab — Practicals (1–5)
 
 A clean collection of foundational web development practicals covering semantic HTML, CSS styling, layouts, forms, and interactive JavaScript.
-## Live Deployed portfolio (Unit 5) **Live Website URL:**https://web-development-practical-lilac.vercel.app/
+## Live Deployed portfolio (Unit 5) 
+**Live Website URL:**https://web-development-practical-lilac.vercel.app/
+#Intro
 ## 📁 Project Structure
 
 ```text
@@ -33,4 +35,4 @@ web-practicals/
     ├── index.html
     ├── style.css
     └── script.js
-## Live Deployed portfolio (Unit 5) **Live Website URL:**https://web-development-practical-lilac.vercel.app/
+
