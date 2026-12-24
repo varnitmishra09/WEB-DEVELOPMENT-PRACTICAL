@@ -33,7 +33,4 @@ web-practicals/
     ├── index.html
     ├── style.css
     └── script.js
-
-**unit-5-portfolio.vercel.app
-I
-  
+## Live Deployed portfolio (Unit 5) **Live Website URL:**https://web-development-practical-lilac.vercel.app/
