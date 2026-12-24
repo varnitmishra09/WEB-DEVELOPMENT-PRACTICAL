@@ -34,7 +34,6 @@ web-practicals/
     ├── style.css
     └── script.js
 
-
+https://unit-5-portfolio.vercel.app/
 I
-  https://varnitmishra09.github.io/unit-5-portfolio/
-
+  
