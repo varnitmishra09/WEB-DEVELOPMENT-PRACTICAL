@@ -34,6 +34,6 @@ web-practicals/
     ├── style.css
     └── script.js
 
-https://unit-5-portfolio.vercel.app/
+unit-5-portfolio.vercel.app
 I
   
